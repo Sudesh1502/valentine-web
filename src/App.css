@@ -1,0 +1,73 @@
+.app{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: pink;
+}
+
+h1{
+  color: rgb(224, 13, 161);
+}
+
+.buttons{
+  display: flex;
+  gap: 70px;
+  margin-top: 20px;
+  justify-content: center;
+  align-items: center;
+}
+.imag{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+}
+.buttons > button{
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: rgb(224, 13, 161);
+  color: white;
+}
+
+.gifts{
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+.box{
+  border: 2px solid rgb(224, 13, 161);
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 200px;
+}
+
+.box:hover{
+  transform: scale(1.05);
+}
+
+.giftImg{
+  height: 150px;
+}
+
+.heartsbg{
+  height: 100vh;
+  background-image: url('https://media.tenor.com/9n2mXolXoAAAAAi/heart-background.gif');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

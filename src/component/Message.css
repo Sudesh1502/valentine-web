@@ -1,0 +1,128 @@
+.messageContainer {
+    position: relative;
+    z-index: 10;
+
+    width: 35rem;
+    height: 45rem;
+    padding: 40px;
+
+    border-radius: 10px;
+    /* border: 1px solid rgba(0,0,0,0.2); */
+
+    /* ⭐ PAPER BACKGROUND */
+    background-image: url("../assets/paper.png");
+    background-size: cover;
+    background-position: center;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.messageHead{
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.messagePara{
+    font-size: 1rem;
+    font-weight: 500;
+    font-family: 'Great Vibes', cursive;
+}
+
+.messagephoto{
+    width: 100%;
+    height: 180px;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.typed-cursor {
+  font-size: 26px;
+  color: #ff4d6d;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.messagePara {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.2;
+  color: #5a2a2a;
+}
+
+.messagePara span,
+.typedText {
+  font-family: 'Great Vibes', cursive;
+  line-height: 1.2;
+}
+
+
+.polaroid {
+  background: white;
+  padding: 12px 12px 10px 12px;   /* extra bottom space like polaroid */
+  width: fit-content;
+  border-radius: 6px;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+
+  transform: rotate(-3deg);   /* slight tilt */
+  transition: 0.3s ease;
+}
+
+.polaroid:hover {
+  transform: rotate(0deg) scale(1.03);
+}
+
+.messagephoto {
+  width: 160px;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+.messagephoto {
+  width: 130px;   /* 🔽 reduce size */
+  /* height: auto; */
+}
+
+.caption {
+  text-align: center;
+  font-family: 'Great Vibes', cursive;
+  margin-top: 10px;
+  font-size: 20px;
+  color: #333;
+}
+
+
+.backBtn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+
+  background: #ff4d6d;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: 0.2s ease;
+}
+
+.backBtn:hover {
+  transform: scale(1.05);
+}

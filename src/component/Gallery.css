@@ -1,0 +1,107 @@
+.galleryContainer {
+  width: 90% !important;
+  height: 90% !important;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.galleryTitle {
+  font-family: 'Great Vibes', cursive;
+  font-size: 40px;
+  color: #ff4d6d;
+  margin-bottom: 30px;
+}
+
+/* grid layout */
+.galleryGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 30px;
+  align-items: center;  /* ⭐ prevents stretching */
+}
+
+/* polaroid card */
+.polaroid {
+  background: #fff;
+  padding: 12px 12px 30px;
+  border-radius: 6px;
+  width: 220px;
+  height: 320px;           /* ⭐ FIXED CARD HEIGHT */
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  transition: 0.3s ease;
+}
+
+
+/* slight random rotation */
+.polaroid-0 { transform: rotate(-4deg); }
+.polaroid-1 { transform: rotate(3deg); }
+.polaroid-2 { transform: rotate(-6deg); }
+.polaroid-3 { transform: rotate(5deg); }
+
+.polaroid:hover {
+  transform: rotate(0deg) scale(1.05);
+  z-index: 5;
+}
+
+.polaroid img {
+  width: 100%;
+  height: 220px;          /* ⭐ FIXED IMAGE HEIGHT */
+  object-fit: cover;      /* crop nicely */
+  border-radius: 4px;
+}
+
+.caption {
+  text-align: center;
+  font-family: 'Great Vibes', cursive;
+  margin-top: 8px;
+  font-size: 18px;
+}
+
+/* tape effect */
+.polaroid::before {
+  content: "";
+  position: absolute;
+  width: 60px;
+  height: 20px;
+  background: rgba(255,255,255,0.6);
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-5deg);
+  border-radius: 4px;
+}
+
+.galleryContainer {
+  padding-bottom: 50px;
+  margin-bottom: 30px !important;
+  overflow: scroll;
+}
+.galleryContainer::-webkit-scrollbar{
+    display: none;
+}
+
+.backBtn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+
+  background: #ff4d6d;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: 0.2s ease;
+}
+
+.backBtn:hover {
+  transform: scale(1.05);
+}
