@@ -10,7 +10,8 @@ function Yes() {
     <>
     {gifts ? <Gifts/> :  <div className="app">
         <div className="container">
-          <h1>Happy Valentie's Day My Cutie😘😘❤️🎊🍫</h1>
+          <h1>Yeaaa.. I Knew it...😘❤️</h1>
+          <h1>Happy Valentine's Day My Cutie😘😘❤️🎊🍫</h1>
           <div className="imag">
             <img src={yesgif} alt="Happy GIF" />
           </div>
